@@ -8,6 +8,9 @@ app = FastAPI()
 model = joblib.load("zoomcamp.pkl")
 
 @app.get("/predict")
+def home():
+    return {"message": "Welcome to the House Price Prediction API!"}    
+@app.post("/predict")
 
 def predict(
     bedrooms: int,

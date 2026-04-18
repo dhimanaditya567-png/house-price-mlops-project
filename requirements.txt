@@ -1,6 +1,5 @@
 fastapi
 uvicorn
+numpy
 scikit-learn
 joblib
-numpy
-pandas
